@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+body {
+    font-family:'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    // لجعلها تمتد ملئ الشاشة
+    flex-wrap: wrap;
+
+    section {
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    font-size: 25px;
+
+        .header {
+            background-color: #645fa5;
+            display: flex;
+            border-bottom: 5px solid #555;
+            align-items: center;
+            align-content: center;
+            flex-flow: row wrap;
+            padding: 0px 120px;
+            
+            .branding{
+                a {
+                    color: #fff;
+                    text-decoration: none;
+                    i {
+                        margin-left: 15px;
+                    }
+                    h1 {
+                    font-size: 25px;  
+                    }
+                }
+            }
+            nav {
+                margin-right: auto;
+                ul { 
+                    margin-top: 0;
+                    list-style-type: none;
+                    
+                    li {
+                        float: right;
+                        margin-left: 25px;
+                        a {
+                            text-decoration: none;
+                            color: white;
+                        } 
+                    }
+                    .current a {
+                        color: #32a0c2;             
+                    } 
+                }
+            }
+            a {
+                color: #ffffff;
+                /*الخط وزخرفتة*/
+                // text-decoration: 15px;
+                font-size: 35px;
+                transition: all 0.3s ease;
+                i {
+                    color: #7F8CAA;
+                }
+            }
+            a:hover {
+                color: #B8CFCE;
+            }
+        }
+        #slider {
+            position: relative;
+            margin: auto ;
+            height: 100%;
+            border: 5px solid#333446;
+            /* تُستخدم لإخفاء المحتوى الزائد الذي يتجاوز حدود العنصر، سواء أفقيًا أو عموديًا*/
+            overflow: hidden;
+            #wrapper {
+                width: 400%;
+                height: 100%;
+                /* تُستخدم هذه الخاصية لإضافة حركة سلسة (أنيميشن) عند حدوث تغيير في خاصية transform، مثل التحريك، التكبير، أو التدوير. */
+                transition: transform 0.5s ease-in-out;
+                .content {
+                        /* تجعل العنصر ينجرف (يتحرك) إلى اليمين داخل الحاوية التي يوجد فيها، وتسمح للعناصر الأخرى بأن تلتف حوله. */
+                        float: right;
+                        width: 25%;
+                        height: 100%;
+                        img {
+                            /* حجم تعبئة الصورة داخل الحاوية التي تحتويها */
+                            width: 100%;
+                        }
+                    }
+                }
+                #navlinks {
+                    text-align: center;
+                    /* العنصر يُزال من الترتيب الطبيعي للعناصر (يطفو فوقهم). */
+                    position: absolute;
+                    top: 0;
+                    right: 45%;
+                    ul {
+                        margin: 0px;
+                        padding: 0px;
+                        display: inline-block;
+                        margin-top: 6px;
+                        li {
+                            float: right;
+                            text-align: center;
+                            margin: 10px;
+                            padding: 5px;
+                            /* حينما نمرر المؤشر يصير بوينت على اليو ال */
+                            cursor: pointer;
+                            background-color: #ffffff;
+                            /* ازالة الرموز الافتراضية */
+                            list-style: none ;
+                            border: black 5px solid;
+                            /* لتضهر على شكل دوائر  */
+                            border-radius: 50%;
+                            &:hover {
+                                background-color: chartreuse;
+                            }
+                            }
+                    li:active {
+                    background-color: brown;
+                    }        
+                    li.active:hover {
+                    background-color: darkblue;
+                    }
+                    }
+                }
+            }
+    }
+    section.showcase {
+            background: url('../img/6.jpg') no-repeat center ;
+            min-height: 400px;
+            background-size: cover;
+            text-align: center;
+            color: #ffffff;
+            position: relative;
+            .overlay {
+                background-color: rgba(15, 10, 5, 0.8);
+                height: 100%;
+                width: 100%;
+                position: absolute;
+            }
+            h1 {
+                margin-top: 100px;
+                font-size: 55px;
+                margin-bottom: 10px;
+            }
+            p {
+                font-size: 20px;
+            }
+        }
+    section.newsletter {
+        padding: 15px 120px;
+        color: #ffffff;
+        background: linear-gradient(#7a8a89,#333446);
+        display: block;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        h1 {
+            align-items: center;
+            text-align: center;
+            display: block;
+            }
+        form {
+            float: center;
+            margin-top: 15px;
+            display: block;
+            flex-flow: wrap row;
+            justify-content: center;
+            align-items: center;
+            align-content: center;
+            text-align: center;
+            margin-bottom: 20px;
+            input[type="email"] {
+                direction: center ;
+                padding: 4px;
+                height: 25px;
+                width: 25%;
+                }
+             .button {
+                display: inline-block;
+                height: 38px;
+                background-color: #cccccc;
+                padding-left: 20px;
+                padding-right: 20px;
+                color: #333446;
+                }
+
+            }
+        }
+    section.boxes {
+        margin-top: 0;
+        padding: 60px 120px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        background-color: #333446;
+        color: #ffffff;
+        i {
+            color: #32a0c2;
+        }
+        .box {
+            text-align: center;
+            margin-left: 10px;
+        }
+        }
+    section.footer {
+        padding: 20px;
+        margin-top: 0;
+        color: #ffffff;
+        background: linear-gradient(#333446,#7a8a89) ;
+        text-align: center;
+        width: 100%;
+        p {
+        margin-top: 50px;
+        text-decoration: center;
+        font-weight: bold;
+        }
+        }
+    }
+
+@media (max-width:1020px) {
+    .boxes {
+        flex-direction: column !important;
+    }
+}
+@media (max-width:992px) {
+    .newsletter input[type="email"] {
+    width: 50% !important;
+    }
+}

@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="desctiption" content="موقعي الشخصي">
+        <meta name="author" content="يحي العـبدلي">
+        <title>يحي العبدلي</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="css/slidr.css">
+        <body>
+            <main>
+                <section >
+                    <div class="header">
+                        <div class="branding" style="flex-grow: 8;">
+                        <h1><a href="index.html"><i class="fa fa-user-circle"> </i>صفحة <span class="highalight">يحي العبدلي</span></a></h1>
+                    </div>
+                     <nav>
+                        <ul>
+                            <li ><a href="index.html">الرئيسية</a></li>
+                            <li class="current"><a href="gallery.html">معرض الاعمال</a></li>
+                        </ul>
+                    </nav>
+                    </div>
+                    
+                </section>
+
+                    <section >
+                        <div id="slider">
+                            <div id="wrapper">
+                            <div class="content">
+                                <img src="img/1.jpg" >
+                            </div>
+                            <div class="content">
+                                <img src="img/2.jpg" >
+                            </div>
+                            <div class="content">
+                                <img src="img/3.jpg" >
+                            </div>
+                            <div class="content">
+                                <img src="img/4.jpg" >
+                            </div>
+                        </div>
+
+                        <div id="navlinks">
+                            <ul>
+                                <!-- معنى داتا بوس، هذه الخاصية تُحدد موضع العنصر عند الضغط عليه، وتُستخدم لحساب مقدار التحريك -->
+                                <li class="itemLinks" data-pos="0"></li>
+                                <li class="itemLinks" data-pos="1"></li>
+                                <li class="itemLinks" data-pos="2"></li>
+                                <li class="itemLinks" data-pos="3"></li>
+                            </ul>
+
+                        </div>
+
+                        </div>
+                        
+                    </section>
+                
+                
+
+                <section class="footer">
+                    <!-- هنا وضع كيرينت ييرس لوضع السنة الميلادية واضاف لها كود جيكوري -->
+                    <p>جميع الحقوق محفوظة ابو اسامة &copy;  <span id="currentYear"></span></p>
+                </section>
+            </main>
+            <!-- هذه مكتبة الجيكوري -->
+             
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script src="js/slidr.js"></script>
+            <script src="js/scripts.js"></script>
+        </body>
+    </head>
+</html>
